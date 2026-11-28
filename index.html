@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#072956">
+  <title>Sistema Espontone | Proposta de desenvolvimento</title>
+  <link rel="stylesheet" href="estilos.css">
+  <script src="proposta.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="#inicio" aria-label="Espontone, início da proposta">
+        <img src="logo-espontone.png" width="611" height="190" alt="Espontone">
+      </a>
+      <nav aria-label="Seções da proposta">
+        <a href="#fases">Escopo</a>
+        <a href="#equipe">Equipe e tecnologia</a>
+        <a href="#pagamento">Pagamento</a>
+      </nav>
+      <button class="button button-subtle print-button" type="button" data-print hidden>Imprimir / PDF <span aria-hidden="true">↗</span></button>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <div class="shell">
+      <section class="hero" id="inicio" aria-labelledby="titulo">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="accent-dot" aria-hidden="true"></span> Sistema Espontone · Proposta de desenvolvimento</p>
+          <h1 id="titulo">Seu CRM em operação <em>na semana 12.</em></h1>
+          <p class="hero-summary">A implantação começa pelo comercial. Depois, empreendimentos, finanças e RH entram na mesma plataforma, com entregas que a Espontone valida fase a fase.</p>
+          <div class="hero-actions">
+            <a class="button button-dark" href="#fases">Ver as entregas <span aria-hidden="true">↓</span></a>
+            <a class="hero-secondary" href="#pagamento">Condição de parceria <span aria-hidden="true">↘</span></a>
+          </div>
+          <p class="hero-timing">Prazo estimado no plano inicial, a partir da abertura do projeto.</p>
+        </div>
+
+        <aside class="project-summary" aria-labelledby="titulo-fluxo">
+          <p class="eyebrow">Primeira entrega operacional</p>
+          <h2 class="project-summary-title" id="titulo-fluxo">O caminho de um lead</h2>
+          <ol class="lead-flow">
+            <li><strong>O lead entra no CRM</strong><span>A origem e a campanha ficam registradas.</span></li>
+            <li><strong>O lead chega ao corretor responsável</strong><span>O sistema distribui pelo rodízio da equipe.</span></li>
+            <li><strong>A gestão acompanha o avanço</strong><span>O painel mostra visitas, propostas e conversões.</span></li>
+          </ol>
+        </aside>
+      </section>
+
+      <ul class="module-strip" aria-label="Áreas da plataforma">
+        <li><a href="#fase-2">CRM e Comercial</a></li>
+        <li><a href="#fase-3">Empreendimentos</a></li>
+        <li><a href="#fase-4">Financeiro</a></li>
+        <li><a href="#fase-5">Recursos Humanos</a></li>
+      </ul>
+
+      <section class="section" id="fases" aria-labelledby="titulo-fases">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Escopo e cronograma</p>
+            <h2 id="titulo-fases">O que muda em cada fase</h2>
+          </div>
+          <div class="scope-intro">
+            <p>O plano inicial reúne quatro módulos em cinco fases, com implantação completa estimada em 26 semanas.</p>
+            <a href="#ajustar-recursos" data-planner-link hidden>Simular outras prioridades <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+
+        <ol class="timeline" aria-label="Duração estimada de cada fase">
+          <li><a href="#fase-1" aria-label="Fundação, 4 semanas"><span>01</span><small>4 sem.</small></a></li>
+          <li><a href="#fase-2" aria-label="CRM e Comercial, 8 semanas"><span>02</span><small>8 sem.</small></a></li>
+          <li><a href="#fase-3" aria-label="Empreendimentos, 4 semanas"><span>03</span><small>4 sem.</small></a></li>
+          <li><a href="#fase-4" aria-label="Financeiro, 5 semanas"><span>04</span><small>5 sem.</small></a></li>
+          <li><a href="#fase-5" aria-label="Recursos Humanos, 5 semanas"><span>05</span><small>5 sem.</small></a></li>
+        </ol>
+
+        <div class="phase-list">
+          <details class="phase" id="fase-1" open>
+            <summary>
+              <span class="phase-number">01</span>
+              <span class="phase-label"><small>Semanas 1 a 4</small><strong>Fundação e infraestrutura</strong><span class="phase-outcome">A Espontone valida os acessos e o ambiente de testes.</span></span>
+              <span class="phase-price">R$ 24.800</span>
+              <span class="toggle-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="phase-content">
+              <div><h3>Entregas</h3><ul>
+                <li>Refinamento do escopo, fluxos de tela, modelo de dados e matriz de acesso.</li>
+                <li>Autenticação, usuários, equipes, permissões aplicadas na API e trilha de auditoria.</li>
+                <li>Ambientes de homologação e produção, VPS Hostinger, Docker, publicação automatizada, armazenamento privado e rotina de backup.</li>
+              </ul></div>
+              <div class="acceptance"><h3>Critério de aceite</h3><p>Ambiente de homologação disponível, perfis testados e restauração validada com dados de teste.</p><p>Esta fase inclui <strong>R$ 4.800</strong> de infraestrutura inicial.</p></div>
+            </div>
+          </details>
+
+          <details class="phase" id="fase-2">
+            <summary>
+              <span class="phase-number">02</span>
+              <span class="phase-label"><small>Semanas 5 a 12</small><strong>CRM e operação comercial</strong><span class="phase-outcome">Do primeiro lead à venda, com histórico para o corretor e indicadores para a gestão.</span></span>
+              <span class="phase-price">R$ 50.400</span>
+              <span class="toggle-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="phase-content">
+              <div><h3>Entregas</h3><ul>
+                <li data-resource="captacao" data-label="Captação de leads">Captação por Meta Lead Ads, uma fonte Google a validar e um formulário próprio, com origem, campanha e tratamento de duplicidade.</li>
+                <li data-resource="distribuicao" data-label="Distribuição e carteira de leads">Distribuição por rodízio e equipe, atribuição e redistribuição manual, carteira individual e histórico do lead.</li>
+                <li data-resource="funis" data-label="Funis, tarefas e atividades comerciais">Funis configuráveis, campos obrigatórios por etapa, anotações, tarefas, lembretes no sistema, visitas, propostas, perdas e vendas.</li>
+                <li data-resource="indicadores" data-label="Arquivos do corretor, painéis e indicadores">Pasta de arquivos e painel do corretor. Indicadores de conversão, tempo por etapa, gargalos, visitas, VGV e ranking para os perfis autorizados.</li>
+              </ul></div>
+              <div class="acceptance"><h3>Critério de aceite</h3><p>Um lead de teste por fonte acordada entra com a origem correta, é distribuído pela regra aprovada e conserva o histórico ao trocar de etapa ou responsável. Corretor e gestor veem os dados permitidos para seus perfis.</p></div>
+            </div>
+          </details>
+
+          <details class="phase" id="fase-3">
+            <summary>
+              <span class="phase-number">03</span>
+              <span class="phase-label"><small>Semanas 13 a 16</small><strong>Projetos e empreendimentos</strong><span class="phase-outcome">O corretor filtra imóveis por região e preço e encontra plantas, fotos e materiais no catálogo.</span></span>
+              <span class="phase-price">R$ 22.200</span>
+              <span class="toggle-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="phase-content">
+              <div><h3>Entregas</h3><ul>
+                <li data-resource="catalogo" data-label="Catálogo de empreendimentos">Catálogo com fichas técnicas e comerciais, localização, tipologias, preços e situação comercial.</li>
+                <li data-resource="mapa" data-label="Mapa e filtros de empreendimentos">Mapa interativo e filtros por região, construtora, características e preço.</li>
+                <li data-resource="galeria" data-label="Galeria e biblioteca de empreendimentos">Galeria e biblioteca privada para fotos, plantas, vídeos, tabelas e materiais comerciais.</li>
+              </ul></div>
+              <div class="acceptance"><h3>Critério de aceite</h3><p>A administração publica um empreendimento. O corretor autorizado o encontra pelo mapa ou pelos filtros e acessa seus materiais.</p></div>
+            </div>
+          </details>
+
+          <details class="phase" id="fase-4">
+            <summary>
+              <span class="phase-number">04</span>
+              <span class="phase-label"><small>Semanas 17 a 21</small><strong>Gestão financeira</strong><span class="phase-outcome">O Financeiro acompanha vencimentos, saldo e gastos por centro de custo.</span></span>
+              <span class="phase-price">R$ 29.600</span>
+              <span class="toggle-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="phase-content">
+              <div><h3>Entregas</h3><ul>
+                <li data-resource="lancamentos" data-label="Lançamentos e contas a pagar e receber">Receitas, despesas, comprovantes, contas a pagar e receber, recorrências, parcelamentos, alertas e histórico de inadimplência.</li>
+                <li data-resource="controles" data-label="Orçamento, fluxo de caixa e DRE">Orçamento por categoria ou centro de custo, acompanhamento de consumo, fluxo de caixa, DRE gerencial e rentabilidade por centro.</li>
+                <li data-resource="relatorios" data-label="Painel financeiro e exportações">Painel com saldo, valores previstos e realizados e comparativos mensais. Exportação dos relatórios acordados para Excel e PDF.</li>
+              </ul></div>
+              <div class="acceptance"><h3>Critério de aceite</h3><p>Lançamentos de teste reconciliam com os totais dos relatórios. Duas pessoas do Financeiro operam o módulo e o acesso da direção segue a matriz aprovada.</p></div>
+            </div>
+          </details>
+
+          <details class="phase" id="fase-5">
+            <summary>
+              <span class="phase-number">05</span>
+              <span class="phase-label"><small>Semanas 22 a 26</small><strong>RH e entrega final</strong><span class="phase-outcome">O RH consulta documentos com acesso restrito. Os administradores recebem treinamento para operar a plataforma.</span></span>
+              <span class="phase-price">R$ 18.640</span>
+              <span class="toggle-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="phase-content">
+              <div><h3>Entregas</h3><ul>
+                <li data-resource="cadastro-rh" data-label="Cadastro e histórico de colaboradores">Cadastro e pesquisa de corretores e colaboradores, com histórico de ingresso, alterações e desligamento.</li>
+                <li data-resource="documentos-rh" data-label="Documentos de RH e controle de acesso">Pastas privadas de documentos pessoais, profissionais e contratuais, com acesso por perfil e registro de consultas.</li>
+                <li>Homologação dos quatro módulos, treinamento de administradores e entrega de documentação técnica e operacional.</li>
+              </ul></div>
+              <div class="acceptance"><h3>Critério de aceite</h3><p>Perfis autorizados consultam documentos com registro em auditoria. A Espontone valida os módulos e recebe a documentação de operação.</p></div>
+            </div>
+          </details>
+        </div>
+        <section class="resource-planner" id="ajustar-recursos" aria-labelledby="titulo-ajustes">
+          <h3 id="titulo-ajustes">A prioridade é da Espontone</h3>
+          <p>Mapa e filtros são urgentes para os corretores? Simule trazer esse recurso para uma fase anterior. Com o mesmo escopo, o investimento total permanece igual.</p>
+          <p>A fundação técnica e a homologação final ficam nas fases previstas. A equipe valida dependências, datas, valores por fase e critérios de aceite antes de confirmar a nova ordem.</p>
+          <form class="planner-form" data-planner hidden>
+            <div class="planner-fields">
+              <label>Recurso
+                <select name="recurso" required></select>
+              </label>
+              <label>Fase de destino
+                <select name="fase" required></select>
+              </label>
+              <button class="button button-dark" type="submit">Mover recurso</button>
+            </div>
+            <p class="planner-current" data-current></p>
+            <div class="planner-actions">
+              <button class="button button-subtle" type="reset">Restaurar proposta original</button>
+              <span role="status" data-status></span>
+            </div>
+          </form>
+          <div class="planner-changes" data-changes hidden>
+            <h4>Realocações propostas</h4>
+            <ul></ul>
+          </div>
+        </section>
+      </section>
+
+      <section class="section" id="equipe" aria-labelledby="titulo-equipe">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Equipe e tecnologia</p>
+            <h2 id="titulo-equipe">Equipe para construir e implantar</h2>
+          </div>
+          <p>O projeto inclui as especialidades necessárias para desenvolver, testar e colocar os quatro módulos em produção.</p>
+        </div>
+        <dl class="roles">
+          <div><dt>Front-end e UX</dt><dd>Fluxos de uso e interface web responsiva para corretores, gestores, Financeiro e RH.</dd></div>
+          <div><dt>Back-end</dt><dd>Regras de negócio, autenticação, permissões por perfil e serviços dos módulos.</dd></div>
+          <div><dt>Dados e indicadores</dt><dd>Banco de dados, histórico, métricas comerciais, relatórios e consistência dos lançamentos.</dd></div>
+          <div><dt>APIs e integrações</dt><dd>Captação de leads, validação de entradas, prevenção de registros repetidos e testes de integração.</dd></div>
+          <div><dt>Segurança e infraestrutura</dt><dd>Configuração da VPS, controle de acesso, auditoria, backups e monitoramento.</dd></div>
+          <div><dt>Qualidade e coordenação</dt><dd>Planejamento, testes automatizados nos fluxos críticos, demonstrações e homologação com a Espontone.</dd></div>
+        </dl>
+        <div class="technical-grid">
+          <article class="technical-card">
+            <p class="eyebrow">Arquitetura proposta</p>
+            <h3>Docker na Hostinger</h3>
+            <p>React e TypeScript na interface, Node.js e NestJS na API, PostgreSQL para dados e armazenamento privado para arquivos. Implantação em Linux com Docker Compose. A VPS Hostinger KVM 4 no Brasil é a referência para produção, sujeita à disponibilidade e ao dimensionamento na fase 1.</p>
+            <ul class="tech-list" aria-label="Tecnologias propostas">
+              <li>React</li><li>TypeScript</li><li>NestJS</li><li>PostgreSQL</li><li>Docker</li>
+            </ul>
+          </article>
+          <article class="technical-card technical-quality">
+            <p class="eyebrow">Práticas de engenharia</p>
+            <h3>Segurança e operação</h3>
+            <p>Revisão de código, CI/CD, testes automatizados, HTTPS, gestão de credenciais, permissões na API e auditoria de ações relevantes. Backup externo e teste de restauração fazem parte da entrega.</p>
+            <p>A equipe usa IA para apoiar desenvolvimento e testes, com revisão humana.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section terms" id="premissas" aria-labelledby="titulo-premissas">
+        <div class="section-heading">
+          <div><p class="eyebrow">Antes do início</p><h2 id="titulo-premissas">Premissas da proposta</h2></div>
+          <p>O cronograma começa após a abertura do projeto e depende da disponibilização de acessos, dados e retornos da Espontone.</p>
+        </div>
+        <details open>
+          <summary>O que compõe o investimento<span class="toggle-icon" aria-hidden="true"></span></summary>
+          <p><strong>R$ 140.840</strong> cobrem a equipe, o desenvolvimento, os testes, a implantação e o treinamento. Os <strong>R$ 4.800</strong> restantes são uma provisão para os primeiros 12 meses a partir da ativação da infraestrutura. Ela considera VPS Hostinger, domínio, armazenamento, backup externo, mapas e monitoramento para o volume inicial. As renovações posteriores e necessidades acima da provisão dependem de cotação e aprovação.</p>
+        </details>
+        <details>
+          <summary>O que precisa ser definido no refinamento<span class="toggle-icon" aria-hidden="true"></span></summary>
+          <p>Validar fontes, formulários e credenciais, regra de duplicidade e distribuição, indicadores e ranking, relatórios financeiros exportáveis, acesso da direção, retenção documental, limites de arquivos e volume inicial. A operação financeira parte de lançamentos manuais. Preços e disponibilidade dos empreendimentos são atualizados pela equipe da Espontone.</p>
+        </details>
+        <details>
+          <summary>O que depende de contratação adicional<span class="toggle-icon" aria-hidden="true"></span></summary>
+          <p>Integrações adicionais com portais, WhatsApp, telefonia, e-mail ou bancos, migração de dados legados, IA como funcionalidade do produto e manutenção recorrente serão avaliadas separadamente. Aprovação interna de pagamentos, folha e recomendação automática de empreendimentos ficam fora do escopo desta proposta.</p>
+        </details>
+      </section>
+      <div class="proposal-references">
+        <span><strong>Sistema Espontone</strong> · Proposta de desenvolvimento</span>
+        <div><span>Briefing funcional v1.0</span><a href="https://www.hostinger.com/vps/servers/brazil">VPS Hostinger Brasil</a></div>
+      </div>
+
+      <div class="commercial-close">
+        <section class="section payment-section" id="pagamento" aria-labelledby="titulo-pagamento">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Condição de parceria</p>
+              <h2 id="titulo-pagamento">15% para começar. Saldo no aceite.</h2>
+            </div>
+            <p>Cinco parcelas mensais acompanham a execução. Os últimos 15% ficam para depois da homologação final e da entrega da documentação.</p>
+          </div>
+          <div class="payment-grid">
+            <article class="payment-card">
+              <p class="payment-percent">15% do investimento</p>
+              <h3>Entrada</h3>
+              <p class="payment-value">R$ 21.846,00</p>
+              <p>Na contratação e abertura do projeto.</p>
+            </article>
+            <article class="payment-card payment-card-main">
+              <p class="payment-percent">70% do investimento</p>
+              <h3>Durante a execução</h3>
+              <p class="payment-value">5 × R$ 20.389,60</p>
+              <p>Parcelas mensais, a partir do primeiro mês após o início.</p>
+            </article>
+            <article class="payment-card">
+              <p class="payment-percent">15% do investimento</p>
+              <h3>Saldo final</h3>
+              <p class="payment-value">R$ 21.846,00</p>
+              <p>Após a homologação final e a entrega da documentação.</p>
+            </article>
+          </div>
+        </section>
+
+        <ul class="closing-includes" aria-label="Incluído na proposta">
+          <li>Quatro módulos implantados</li>
+          <li>Treinamento e documentação</li>
+          <li>Infraestrutura prevista para os primeiros 12 meses</li>
+        </ul>
+
+        <p class="closing-next"><strong>Próximo passo</strong> Vamos validar as fontes de leads e as prioridades da primeira entrega.</p>
+
+        <section class="proposal-total" aria-labelledby="titulo-investimento">
+          <h2 id="titulo-investimento">Investimento total</h2>
+          <p class="total-value">R$ 145.640,00</p>
+        </section>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
